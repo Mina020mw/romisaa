@@ -1,0 +1,26 @@
+/* cinematic velvet theme */
+body{background:#0a0205}
+#canvas-3d{filter:saturate(1.18) contrast(1.06)}
+.vignette{box-shadow:inset 0 0 180px 50px #12000699}
+.brand,.scene-dots{background:#1a050dbb;border:1px solid #ffb3c033;border-radius:40px;padding:8px 14px;backdrop-filter:blur(12px)}
+.scene-dot{transition:.4s}.scene-dot.active{width:26px;border-radius:9px;background:#ff3b5f;box-shadow:0 0 14px #ff3b5f}
+.hud-btn{background:#1a050dbb;border-color:#ffb3c033;backdrop-filter:blur(12px)}
+.next-btn{position:relative;overflow:hidden;color:#fff;background:linear-gradient(135deg,#ff3b5f,#8f0c28);border-color:#ffc2ccaa;box-shadow:0 10px 34px #e11d4877}
+.next-btn::after{content:'';position:absolute;top:0;bottom:0;width:36px;background:linear-gradient(90deg,transparent,#fff6,transparent);animation:shine 3.2s infinite}
+@keyframes shine{from{left:-50px}55%,to{left:120%}}
+.letter-card,#air-message-card{background:radial-gradient(circle at 50% 30%,#fffaf0,#f1e4cf);box-shadow:0 30px 90px #000d,0 0 60px #e11d4840,inset 0 0 0 9px #f8efe0,inset 0 0 0 11px #b8893f,inset 0 0 0 15px #f8efe0,inset 0 0 0 16px #b8893f66}
+.env-body{background:linear-gradient(145deg,#c41635,#560513);border:1px solid #e9bd66;box-shadow:0 8px 24px #000a,0 0 18px #ff2d5555}
+.env-flap{background:linear-gradient(#e0234a,#8e0c24)}
+.env-seal{background:radial-gradient(circle at 35% 30%,#ffeab8,#b07c25)}
+.globe-quote{font-size:clamp(23px,4vw,40px);color:#ffe9b8;text-shadow:0 0 26px #ffb33e99}
+.garden-title{background:linear-gradient(90deg,#ffd6dd,#ff5c7a,#ffd27a,#ffd6dd);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 18px #ff3b5f88);animation:flow 6s linear infinite}
+@keyframes flow{to{background-position:250% 0}}
+.ending-card{background:#1c0610d9;border:1px solid #e9bd6688;border-radius:28px;box-shadow:0 0 90px #e11d4855;backdrop-filter:blur(16px)}
+.ending-heart{animation:beat 1.2s infinite}
+@keyframes beat{15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.15)}60%{transform:scale(1)}}
+#chapter{position:fixed;left:0;right:0;top:12%;z-index:55;text-align:center;pointer-events:none;opacity:0;font:700 clamp(30px,7vw,56px) 'Aref Ruqaa',serif;color:#ffe6ea;text-shadow:0 0 30px #ff2d55,0 2px 12px #000}
+#chapter.show{animation:chap 2.8s .5s ease both}
+@keyframes chap{0%{opacity:0;transform:scale(.85);filter:blur(10px)}22%,72%{opacity:1;transform:none;filter:none}100%{opacity:0;transform:translateY(-22px)}}
+.fx-layer{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:screen}
+.hud-top{display:none!important}
+.globe-quote{font-size:clamp(16px,2vw,22px)}
